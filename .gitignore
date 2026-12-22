@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+alembic/versions/*.pyc
+*.log
+
+# Local credentials and private keys
+secrets/
+secrets.*
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.pem
+!certs/DigiCertGlobalRootCA.crt.pem
